@@ -5,7 +5,7 @@ export default function Home() {
   const [time, setTime] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   // Set your launch date here
-  const LAUNCH_AT = new Date("2025-09-22T12:00:00Z");
+  const LAUNCH_AT = new Date("2025-09-23T12:00:00Z");
 
   useEffect(() => {
     function updateCountdown() {
